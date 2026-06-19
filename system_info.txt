@@ -1,0 +1,37 @@
+Linux SOC-ANALYST 6.19.14+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.19.14-1+kali1 (2026-05-05) x86_64 GNU/Linux
+bharath
+SOC-ANALYST
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+/usr/lib/xorg/Xorg.wrap
+/usr/lib/chromium/chrome-sandbox
+/usr/lib/openssh/ssh-keysign
+/usr/bin/kismet_cap_nxp_kw41z
+/usr/bin/kismet_cap_ubertooth_one
+/usr/bin/gpasswd
+/usr/bin/rsh-redone-rsh
+/usr/bin/umount
+/usr/bin/kismet_cap_ti_cc_2531
+/usr/bin/rsh-redone-rlogin
+/usr/bin/kismet_cap_hak5_wifi_coconut
+/usr/bin/pkexec
+/usr/bin/kismet_cap_nrf_52840
+/usr/bin/kismet_cap_nrf_51822
+/usr/bin/newgrp
+/usr/bin/kismet_cap_rz_killerbee
+/usr/bin/sudo
+/usr/bin/su
+/usr/bin/chfn
+/usr/bin/ntfs-3g
+/usr/bin/kismet_cap_ti_cc_2540
+/usr/bin/kismet_cap_linux_bluetooth
+/usr/bin/fusermount3
+/usr/bin/passwd
+/usr/bin/chsh
+/usr/bin/kismet_cap_nrf_mousejack
+/usr/bin/kismet_cap_linux_wifi
+/usr/bin/mount
+/usr/sbin/pppd
+/usr/sbin/mount.cifs
+/usr/sbin/mount.nfs
